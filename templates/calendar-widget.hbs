@@ -1,0 +1,64 @@
+{{!--
+	Calendar widget body. Reuses Forbidden Lands system classes wherever
+	possible:
+	  .sheet-tabs       — dark header bar (used here for the phase header row)
+	  .border           — decorative parchment border
+	  .item-list        — vertical lists with header bar
+	  .flex .row .column .gap — layout primitives
+	The root <section> is provided by ApplicationV2 with classes
+	`fbl-calendar forbidden-lands` so we inherit all system tokens.
+--}}
+<div class="calendar-body">
+
+	<div class="sheet-tabs flex row line-1 {{#if isGM}}clickable{{/if}}"
+	     {{#if isGM}}data-action="openSetDate" role="button" tabindex="0" title="Click to set date"{{/if}}>
+		<b class="tab-item phase">{{phaseLabel}}</b>
+		<span class="day">{{dayOfPhase}} / {{phaseDays}}</span>
+	</div>
+
+	<div class="line-2 flex row {{#if isGM}}clickable{{/if}}"
+	     {{#if isGM}}data-action="openSetDate" role="button" tabindex="0" title="Click to set date"{{/if}}>
+		<span class="season">{{seasonLabel}}</span>
+		<span class="separator">·</span>
+		<span class="year">{{yearLabel}} {{year}}</span>
+	</div>
+
+	{{#if isFestival}}
+		<div class="festival">
+			<span class="sword">x</span>
+			{{festivalLabel}}
+			<span class="skullz">l</span>
+		</div>
+	{{/if}}
+
+	<div class="quarter-strip">
+		{{#each quarters}}
+			<div class="quarter-cell {{#if active}}active{{/if}} {{#if dark}}is-dark{{/if}}"
+			     data-action="setQuarter"
+			     data-quarter-index="{{index}}"
+			     {{#if ../isGM}}role="button" tabindex="0"{{else}}role="presentation" tabindex="-1"{{/if}}
+			     title="{{label}}">
+				<i class="{{iconClass}}"></i>
+				<span>{{label}}</span>
+			</div>
+		{{/each}}
+	</div>
+
+	{{#if isGM}}
+		<div class="actions flex row gap">
+			<button type="button" data-action="rewindDay" title="{{rewindDayLabel}}">
+				<i class="fas fa-fast-backward"></i>
+			</button>
+			<button type="button" data-action="rewindQuarter" title="{{rewindQuarterLabel}}">
+				<i class="fas fa-backward"></i>
+			</button>
+			<button type="button" data-action="advanceQuarter" title="{{advanceQuarterLabel}}">
+				<i class="fas fa-forward"></i>
+			</button>
+			<button type="button" data-action="advanceDay" title="{{advanceDayLabel}}">
+				<i class="fas fa-fast-forward"></i>
+			</button>
+		</div>
+	{{/if}}
+
+</div>

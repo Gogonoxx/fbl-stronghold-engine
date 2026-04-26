@@ -1,0 +1,48 @@
+{
+	"id": "fbl-stronghold-engine",
+	"title": "Forbidden Lands — Stronghold Engine",
+	"description": "Full stronghold automation for Forbidden Lands: calendar widget, season-aware scene lighting, festivals, building production (quarter, weekly, yearly), livestock with births/slaughter/shearing, hireling salaries with non-payment table, overtime work hours, food spoilage, defense rating auto-compute, and reputation tracking.",
+	"version": "1.0.0",
+	"authors": [
+		{
+			"name": "Joshua"
+		}
+	],
+	"compatibility": {
+		"minimum": "13",
+		"verified": "13",
+		"maximum": "13"
+	},
+	"relationships": {
+		"systems": [
+			{
+				"id": "forbidden-lands",
+				"type": "system",
+				"compatibility": {
+					"minimum": "13.0.0",
+					"verified": "13.0.5"
+				}
+			}
+		],
+		"requires": [
+			{
+				"id": "fbl-core-game",
+				"type": "module",
+				"compatibility": {
+					"minimum": "7.0.0",
+					"verified": "7.2.0"
+				}
+			}
+		]
+	},
+	"esmodules": ["scripts/init.js"],
+	"styles": ["styles/fbl-stronghold-engine.css"],
+	"languages": [
+		{
+			"lang": "en",
+			"name": "English",
+			"path": "lang/en.json"
+		}
+	],
+	"flags": {}
+}
