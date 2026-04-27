@@ -122,10 +122,11 @@ book (8 / 5 / 6 per head respectively).
   Morning the herd grows by 1d6.
 - **Sheepfold** — yearly lambing (1d6 lambs at Awakening Day) plus a
   per-animal **Shear** action. Shearing produces 2 Wool per sheep, but each
-  sheared animal goes on a six-month cooldown (configurable). Newborn or
-  freshly bought sheep enter the available pool. The cooldown system uses
-  cohorts internally and reconciles with the live herd count whenever you
-  open the dialog, so births / slaughter / manual edits all propagate.
+  sheared animal then needs roughly six months to regrow its wool before it
+  can be sheared again. Newborn or freshly bought sheep enter the available
+  pool. The cooldown system uses cohorts internally and reconciles with the
+  live herd count whenever you open the dialog, so births / slaughter /
+  manual edits all propagate.
 - **Pigsty** — yearly farrowing (1d36 piglets at Awakening Day).
 
 Births are intentionally **not** capped at building capacity. If you roll
