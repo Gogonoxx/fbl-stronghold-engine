@@ -132,8 +132,9 @@ book (8 / 5 / 6 per head respectively).
 Births are intentionally **not** capped at building capacity. If you roll
 17 piglets in a 12-pig pen the herd really has 17 animals — the row shows
 `17 / 12` with the live count in red so you see the over-capacity at a
-glance, and the cap is applied to production / further births. The GM
-decides whether to slaughter down, build more pens, or live with overflow.
+glance, and the cap is applied to production / further births. The
+players decide whether to slaughter down, build more pens, or live with
+overflow.
 
 All birth events from a single festival day are aggregated into one chat
 card per stronghold ("4 calves were born", "17 piglets were born", etc.)
